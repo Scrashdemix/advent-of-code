@@ -15,4 +15,9 @@ This repository contains my code for the advent of code challenge.
 ## AUC 2025
 | Day | Part 1 | Part 2 |
 | --- | ------ | ------ |
-| 01  |   ⭐   |      |
+| 01  |   ⭐   |        |
+
+## AUC 2026
+| Day | Part 1 | Part 2 |
+| --- | ------ | ------ |
+| 01  |   ⭐   |        |
