@@ -1,5 +1,7 @@
 # advent-of-code
 This repository contains my code for the advent of code challenge.
+> [!NOTE]
+> The code for the second part of a day's challenge is overwritten by the second part. Use the git history for the first part.
 
 ## AUC 2024
 | Day | Part 1 | Part 2 |
@@ -21,4 +23,4 @@ This repository contains my code for the advent of code challenge.
 | Day | Part 1 | Part 2 |
 | --- | ------ | ------ |
 | 01  |   ⭐   |   ⭐   |
-| 02  |   ⭐   |        |
+| 02  |   ⭐   |   ⭐   |

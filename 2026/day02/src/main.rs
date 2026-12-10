@@ -1,6 +1,6 @@
 use std::{fs, println};
 
-use day02::get_distance_between_two_chars;
+use day02::{get_distance_between_two_chars, rearrange_for_longest_distance};
 
 fn main() {
     //let file_name = "resources/example.txt";
@@ -14,7 +14,8 @@ fn main() {
     };
 
     for instruction_set in instruction_list {
-        println!("{}", calc_distance(instruction_set))
+        let ordered_instructions = rearrange_for_longest_distance(instruction_set);
+        println!("{}", calc_distance(&ordered_instructions))
     }
 
     //println!("{:?}", instruction_list);
